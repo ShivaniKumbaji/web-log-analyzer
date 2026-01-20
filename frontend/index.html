@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Server Log Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Web Server Log Analyzer</h1>
+
+    <label for="fileInput">Choose Log File:</label>
+    <input type="file" id="fileInput" title="Select a log file to analyze">
+    <button onclick="uploadLog()">Analyze Uploaded Log</button>
+
+    <div id="status"></div>
+
+    <div id="results">
+      <p><b>Processing Time:</b> <span id="time"></span></p>
+      <p><b>Total Requests:</b> <span id="total"></span></p>
+      <p><b>Status Codes:</b></p>
+      <pre id="codes"></pre>
+      <p><b>Errors:</b> <span id="errors"></span></p>
+    </div>
+
+    <div id="chartContainer">
+      <canvas id="chart"></canvas>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

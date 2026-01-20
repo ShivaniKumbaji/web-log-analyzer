@@ -1,0 +1,26 @@
+{
+    "total_requests": 5,
+    "status_codes": {
+        "200": 3,
+        "404": 1,
+        "500": 1
+    },
+    "errors": [
+        {
+            "line": 3,
+            "error": "Malformed log line",
+            "content": "ERROR: Invalid request format"
+        },
+        {
+            "line": 6,
+            "error": "Malformed log line",
+            "content": "MALFORMED LINE"
+        }
+    ],
+    "start_time": "2026-01-19T12:09:40.636561",
+    "end_time": "2026-01-19T12:09:40.639583",
+    "summary": {
+        "successful_lines": 5,
+        "error_lines": 2
+    }
+}

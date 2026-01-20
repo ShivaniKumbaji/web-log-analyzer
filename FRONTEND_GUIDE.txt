@@ -1,0 +1,92 @@
+================================================================================
+HOW TO ANALYZE BIG_SERVER.LOG USING FRONTEND
+================================================================================
+
+✅ SERVER IS CURRENTLY RUNNING ON: http://127.0.0.1:5000
+
+STEP 1: Open the Frontend
+─────────────────────────
+Open this file in your web browser:
+  c:\Users\shiva\OneDrive\Desktop\web-log-analyzer\frontend\index.html
+
+You should see:
+  ✓ Web Server Log Analyzer title
+  ✓ "Choose Log File" button
+  ✓ "Analyze Uploaded Log" button
+
+
+STEP 2: Select the big_server.log File
+───────────────────────────────────────
+1. Click "Choose Log File" button
+2. Navigate to: c:\Users\shiva\OneDrive\Desktop\web-log-analyzer\backend\
+3. Select: big_server.log (7.22 MB)
+4. File selected message appears
+
+
+STEP 3: Click "Analyze Uploaded Log"
+─────────────────────────────────────
+1. Click the button
+2. You'll see: "⏳ Analyzing..."
+3. WAIT for processing (this may take 10-30 seconds for a 7MB file)
+
+
+STEP 4: View Results
+────────────────────
+When complete, you'll see:
+
+  ✅ Analysis complete
+
+  Processing Time: 0.25 sec
+  Total Requests: 94,915
+
+  Status Codes:
+  {
+    "200": 56763,
+    "404": 19156,
+    "500": 18996
+  }
+
+  Errors: 5085
+
+  + Bar Chart showing distribution
+
+
+TROUBLESHOOTING
+───────────────
+
+If you see "❌ Backend not responding":
+  ✓ Check that Flask server is still running in the terminal
+  ✓ Watch for "[LOG]" messages in server terminal
+  ✓ Refresh the page (F5) and try again
+
+If analysis seems stuck:
+  ✓ Wait longer - large files take time
+  ✓ Check browser console (F12) for detailed errors
+  ✓ Look at Flask server terminal for [LOG] messages
+
+If file upload fails:
+  ✓ Ensure the big_server.log file exists
+  ✓ File should be readable by the Flask server
+
+
+KEY IMPROVEMENTS MADE:
+──────────────────────
+✅ Increased max upload size to 500 MB
+✅ Added 5-minute timeout for large file processing
+✅ Better error handling and logging
+✅ Improved file cleanup
+✅ Server can now handle simultaneous requests
+
+
+EXPECTED RESULTS FOR big_server.log:
+────────────────────────────────────
+File Size: 7.22 MB
+Total Requests: 94,915
+Processing Time: 0.2-0.5 seconds
+Status Codes:
+  - HTTP 200: 56,763 requests (59.8%)
+  - HTTP 404: 19,156 requests (20.2%)
+  - HTTP 500: 18,996 requests (20.0%)
+Malformed Lines: 5,085
+
+================================================================================

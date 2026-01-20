@@ -1,0 +1,9 @@
+Metric,Value
+Total Requests,5
+Status 200,3
+Status 404,1
+Status 500,1
+
+Error Line,Error Message,Content
+3,Malformed log line,ERROR: Invalid request format
+6,Malformed log line,MALFORMED LINE
